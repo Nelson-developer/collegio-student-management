@@ -1,0 +1,6 @@
+Add above <application>:
+<uses-permission android:name="android.permission.INTERNET"/>
+
+Add inside <application> for local HTTP development:
+android:usesCleartextTraffic="true"
+Use HTTPS and remove cleartext traffic for production.
